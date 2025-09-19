@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HTML Form</title>
+</head>
+<body>
+    <h1>
+        MY page
+    </h1>
+  <form action="#" method="post">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required><br><br>
+
+    <label for="age">Age:</label>
+    <input type="number" id="age" name="age" required><br><br>
+
+    <!---->
+
+    <label for="gender">Gender:</label> <p>Select Your Gender:</p>
+    <label for="male">Male</label>
+    <input type="radio" name="gender" id="male"><br>
+
+    <label for="female">Female</label>
+    <input type="radio" name="gender" id="female"><br>
+
+    <label for="others">others</label>
+    <input type="radio" name="gender" id="others"><br>
+<br>
+<br>
+    <select id="gender" name="gender" required>
+      <option value="">Select City</option>
+      <option value="male">Pune</option>
+      <option value="female">Mumbai</option>
+      <option value="other">Nagpur</option>
+    </select><br><br>
+
+    <label for="birthday">Birthday:</label>
+    <input type="date" id="birthday" name="birthday" required><br><br>
+
+    <label for="salary">Salary:</label>
+    <input type="number" id="salary" name="salary" min="0" step="2000" required><br><br>
+
+    <!-- <label for="currency">Currency:</label>
+    <input type="text" id="currency" name="currency" pattern="[A-Za-z]{3}" required><br><br> -->
+
+    <label for="time">Time:</label>
+    <input type="time" id="time" name="time" required><br><br>
+
+    <label for="url">URL:</label>
+    <input type="url" id="url" name="url" required><br><br>
+
+    <label for="search">Search:</label>
+    <input type="search" id="search" name="search" required ><br><br>
+
+    <label for="range">Range:</label>
+    <input type="range" id="range" name="range" min="0" max="100" step="1" required><br><br>
+
+    <label for="week">Week:</label>
+    <input type="week" id="week" name="week" required><br><br>
+
+    <label for="color">Color:</label>
+    <input type="color" id="color" name="color" required><br><br>
+
+    <label for="newsletter">Subscribe to Newsletter:</label><br>
+    <input type="checkbox" id="daily" name="newsletter" value="daily">
+    <label for="daily">Daily</label><br>
+    <input type="checkbox" id="weekly" name="newsletter" value="weekly">
+    <label for="weekly">Weekly</label><br>
+    <input type="checkbox" id="monthly" name="newsletter" value="monthly">
+    <label for="monthly">Monthly</label><br><br>
+
+    <label for="gender">Gender:</label><br>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">Male</label><br>
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label><br>
+    <input type="radio" id="other" name="gender" value="other">
+    <label for="other">Other</label><br><br>
+
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="15" cols="50"></textarea><br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+  </form>
+</body>
+</html>

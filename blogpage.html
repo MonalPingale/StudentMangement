@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="with=device-width, initial-scale=1.0">
+          <title>University Website Design</title>
+          <link rel="stylesheet" href="css1.css">
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.1/css/fontawesome.min.css">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.1/css/fontawesome.min.css">
+<style>
+    
+</style>
+    </head>
+    <body onload="protechtion()">
+         <section class="sub-header">
+            <nav>
+                <a href="style1mona.html" > <img src="eduford_img/logigpa.png" > </img></a>
+               
+                <div class="nav-links" >
+                    <i class="fa fa-times" onclick="hidemenu()"></i>
+                    <ul>
+                        <li><a href="style1mona.html"> <h2>HOME</h2></a></li>
+                        <li><a href="aboutpage.html"> <h2>ABOUT</h2></a></li>
+                        <li><a href="coursepage.html"> <h2>COURSE </h2></a></li>
+                        <li><a href="blogpage.html"> <h2>BLOG</h2></a></li>
+                        <li><a href="conatct.html"> <h2>CONTACT</h2></a></li>
+                    </ul>
+                    
+                </div>
+              
+                <i class="fa fa-bars" onclick="showmenu()" ></i>
+            </nav>
+
+            <h1>Online Certificates $Online program for 2023</h1>
+
+         </section>
+         <!--blog page content-->
+         <section class="blog-content">
+            <div class="row">
+                <div class="blog-left">
+                    <img src="certificate.jpg" id="image" width="500px" height="500px"><br><br>
+	<button id="btn" onclick="backwrd(-1)">Backwrd</button>
+	<button id="btn1" onclick="backwrd(1)">Forward</button>
+                    <h2>Our certificate And Online Programs For 2023</h2>
+                    <p>
+                        Gain a competitive advantage by learning and getting certified as a Java Developer with Oracle.Learn how to build highly <br>functional,
+                        reliable, portable, and secure applications with training created by Oracle's Java experts, who are at the forefront of high-tech 
+                        solutions in the world of With this training, you can stay ahead of the curve with the latest updates and iterations, and  boost your confidence in your own expertise.
+                    </p>
+                    <br>
+                    <p>
+                        certificate program is a non-degree program. Most programs focus on a vocation or field of study and can last from a few weeks to several 
+                        months.People who have an interest in computer programming may wonder, what is a certificate in programming languages? It is a credential
+                         received upon successful completion of training in a variety of computer programming languages. The languages learned may vary from 
+                         school to school depending on the level of training pursued. For instance, some programs may offer training in multiple levels of a 
+                         language, such as Python, while others may offer training in multiple languages such as Java and JavaScript or PHP and MySQL.Programming
+                          language students often have skills in attention to detail, problem-solving and self-motivation. As students master these skills, they 
+                          find themselves better equipped to handle day-to-day issues associated with human interaction.
+
+
+                    </p>
+                    <br>
+                    <p>
+                        Depending on the level of the course and the location, the cost of obtaining a certificate in programming languages can vary. Other 
+                        factors, such as the course length and method of study, may also affect the cost. Students may wish to research or contact their 
+                        school of interest to determine the fees involved.Jobs among graduates with these certificates tend to be competitive due to the 
+                        demand for programmers. The availability of jobs may vary based on the language for which the student is certified. Some jobs that 
+                        one may obtain include a web developer who is responsible for developing the look and functionality of a website. Others may
+                         include a job as a computer programmer or a software application developer who creates applications for mobile devices like cell 
+                         phones and tablets.Certificate programs in programming languages are offered at a variety of institutions worldwide. Because of 
+                         their popularity, they may also be offered online. Search for your program below and contact directly the admission office of the 
+                         school of your choice by filling in the lead form.
+                    </p>
+
+               <div class="comment-box">
+                <h3>Leave a Comment</h3>
+                <form class="comment-form">
+                    <input type="text" placeholder="Enter Name" id="tf1">
+                    <input type="email" placeholder="Enter email" id="tf2">
+                    <textarea  rows="5" placeholder="your comment" id="comm"></textarea>
+                    <button type="submit" class="hero-btn red-btn" onclick="data()">POST COMMENT</button>
+                </form>
+               </div>
+
+
+
+
+
+
+
+
+
+                
+                  
+         </section>
+         
+         <!--footer-->
+
+        
+         
+       
+        
+        
+
+
+
+         <script >
+           var imges1=new Array("pr2.jpeg","pro1.jpeg","pro3,jpeg","pr2.jpeg");
+	var count=0;
+	   function backwrd(status)
+	   {if(document.images)
+	   {
+	    count=count+status;
+		if(count>(imges1.length-1))
+		{
+		count=0;
+		}
+		if(count<0)
+		{
+		count=imges1.length-1;
+		}
+		document.getElementById("image").src=imges1[count];
+	   }
+	   
+	   
+	   }
+       function data()
+       {
+       var name=document.getElementById("tf1").value;
+       var email=document.getElementById("tf2").value;
+       var comm=document.getElementById("comm").value;
+       alert("Comment send succefully!!name:"+name+"<br>email:"+email+"<br>comm:"+comm);
+       }
+       function protechtion()
+    {
+     document.addEventListener("contextmenu",function(e)
+     {e.preventDefault();});
+
+    }
+
+         </script>
+           
+    </body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1><center>MONAL</center></h1>
+        <label for="First name">First Name:</label>
+        <input type="text" id="fname"  required>
+        <br>
+        <br>
+        <label for="last name">Last Name:</label>
+        <input type="text" id="lname" required>
+        <br>
+        <br>
+        <label for="postaddres">Post Address:</label>
+        <input type="text" id="post" required>
+        <br>
+        <br> 
+        <label for="persadd">Personal Address:</label>
+        <input type="text" id="peson" required>
+        <br>
+        <br>
+        <label for="gender">Gender:</label>
+        <input type="radio" name="Gender" value="Male" required>Male
+        <input type="radio" name="Gender" value="FeMale" required>female
+        <input type="radio" name="Gender" value="others" required>others
+        <br>
+        <br>
+        <label for="gmail">Enter your gmail:</label>
+        <input type="email" id="eail" required>
+        <br>
+        <br>
+        <label for="birth date">birth date:</label>
+        <input type="date" id="birhdate" required>
+        <br>
+        <br>
+        <label for="mobile number">mobile number:</label>
+        <input type="text" id="mobno" required>
+        <br>
+        <br>
+        <button onclick="mona()">submit </button>
+        <script>
+            function mona()
+            {
+                    var fn=document.getElementById("fname").value;
+                    var ln=document.getElementById("lname").value;
+                    var po=document.getElementById("post").value;
+                    var pe=document.getElementById("peson").value;
+                    var ge=document.getElementsByName("Gender");
+                    var gem=document.getElementById("eail").value;
+                    var bi=document.getElementById("birhdate").value;
+                    var mo=document.getElementById("mobno").value;
+                alert("you enter:"+fn);
+                alert("you enter:"+ln);
+                alert("you enter:"+po);
+                alert("you enter:"+pe);
+               
+                for(i=0;i<ge.length;i++)
+                {
+                    if(ge[i].checked)
+                    {
+                    alert("you are:"+ge[i].value);
+                    }
+
+                }
+                alert("you enter:"+gem);
+                alert("you enter:"+bi);
+                alert("enter:"+mo);
+            }
+        </script>
+
+        
+    </body>
+</html>

@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+* {
+  box-sizing: border-box;
+}
+.imgset img
+{
+  float: right;
+  width: 200px;
+  height: 200px;
+}
+
+body {
+  font-family: Arial;
+  padding: 10px;
+  background: wit;
+}
+
+/* Header/Blog Title */
+.header {
+  padding: 30px;
+  text-align: center;
+  background: #06132b;;
+}
+
+.header h1 {
+  font-size: 50px;
+  
+  padding-left:  218px;
+  color: white;
+}
+
+/* Style the top navigation bar */
+.topnav {
+  overflow: hidden;
+  background-color: #0e1423;
+  text-align: center;
+  color: #f1f1f1 ;
+  font-size: large;
+  padding: 15px;
+}
+
+/* Style the topnav links */
+.topnav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Change color on hover */
+.topnav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+/* Create two unequal columns that floats next to each other */
+/* Left column */
+.leftcolumn {   
+  float: left;
+  width: 75%;
+}
+
+/* Right column */
+.rightcolumn {
+  float: left;
+  width: 25%;
+  background-color: white;
+  padding-left: 20px;
+}
+
+/* Fake image */
+.fakeimg {
+  background-color: #003a6a;
+    width: 100%;
+    padding: 20px;
+    font-size: 17px;
+    font-family: times;
+    color: white;
+}
+
+/* Add a card effect for articles */
+.card1 {
+  background-color: #003a6a;
+  padding: 40px;
+  margin-top: 20px;
+  color: white;
+}
+.card1 h5{
+  color: black;
+}
+
+/* Clear floats after the columns */
+.row::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Footer */
+.footer {
+  padding: 20px;
+  text-align: center;
+  background: ##003a6a;
+  margin-top: 20px;
+}
+
+/* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 800px) {
+  .leftcolumn, .rightcolumn {   
+    width: 100%;
+    padding: 0;
+  }
+}
+
+/* Responsive layout - when the screen is less than 400px wide, make the navigation links stack on top of each other instead of next to each other */
+@media screen and (max-width: 400px) {
+  .topnav a {
+    float: none;
+    width: 100%;
+  }
+}
+.v1
+{
+  padding: 1px;
+    margin: 5px;
+    margin-bottom: 0;
+    font-size: 14px;
+    font-family:'Times New Roman', Times, serif;
+}
+.v2{
+  padding: 1px;
+    margin: 5px;
+    margin-bottom: 0;
+    font-size: 14px;
+    font-family:'Times New Roman', Times, serif;
+}
+.line{
+  border: 1px solid;
+  background-color: #003a6a;
+  color: white;
+}
+.fakeimg2{
+  width: 1015px;
+ 
+  height: 400px;
+}
+.fakeimg2 img
+{
+  width: 320px;
+  height: 300px;
+  border-radius: 10px;
+  margin: 7px;
+  background-color: red;
+}
+.layer12{
+  padding: 10px;
+
+  width: 1000px;
+  font-size: large;
+  font-family: 'Times New Roman', Times, serif;
+  background: ;
+  padding-top: 0;
+  
+  border-bottom: 3px solid red;
+}
+.tab{
+
+    width: 1000px;
+    height: 288px;
+    border: 1px solid;
+}
+.menu{
+  width: 349px;
+  height: 300px;
+  border: 1px solid;
+  float: right;
+  padding: 10px;
+  background: #003a6a;
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 17px;
+}
+.sona img{
+    width: 1389px;
+    height: 327px;
+}
+.textonimg{
+    position: absolute;
+    top: 25%;
+    color: black;
+    padding: 10px;
+}
+</style>
+<link rel="stylesheet" href="css3.css">
+</head>
+<body onload="disply()">
+
+  <div class="header">
+    
+    <div class="sona">
+      <img src="entc1.png" width="700" height="500" id="imges_mona">
+      <button onclick="disply()">click me</button>
+      <div class="textonimg">
+          <h1>Elecronics And Telecommunication Engineering</h1>
+      </div>
+    </div>
+    </div>
+
+<div class="topnav">
+  <marquee behavior="" direction=""> Welcome To ENTC Department </marquee>
+  
+</div>
+
+<div class="row">
+  <div class="leftcolumn">
+    <div class="card1">
+      
+  <p><h1>Department Of Elecronics And Telecommunication Engineering</h1></p>
+    
+      
+      <p>Electronics and Telecommunication Engineering department is established inyear 2008, with an intake of 60 students, in the sprawling and beautiful campus of Government Polytechnic Awasari(Kh). The department has well qualified and experienced faculty members (HOD+8) to cater the academic requirement of the students. It has laboratories (total 9) to conduct all the practical’s prescribed in MSBTE curriculum.
+        The department conducts technical workshops in every semester to improve the technical skills of the students. The expert lectures on recent trends in Electronics and Telecommunication domain andon soft skills and motivation are amongst the prominent activity undertaken to improve the overall personality of the students. Theindustrial visits to various centers are regularly arranged in order to appraise the students with technological development in electronics. Departmental Students club "Electro Brain" organizes various technical competitions to update the students with knowledge of their field. The community service programs such as tree plantation, swachhata abhiyan, blood donation , social integrity, wetlandetc are clearly reflecting the responsible social perspective of the students.
+        First departmental magazine named "EMBEDDED 1.0" from 2017-2018 academic session provides platforms to showcase the literary talent and knowledge of students in technical and non-technical domain. The alumni of the department are doing their under graduate studies in reputed institutes and are eventually placed in renowned industries, also marked their presence in the domain of Entrepreneurship.</p>
+    
+    </div>
+    <!--librray-->
+    <div class="card">
+      <h2>Library of ENTC Department</h2>
+     
+      <div class="fakeimg2" style="height:200px; background-color: #003a6a;"><img src="eduford_img/etclab2.png" alt="rfef">
+        
+        <img src="eduford_img/etclab4.png" alt="">
+        <img src="eduford_img/etclab7.png" alt="">
+      </div>
+      
+     
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <div class="layer12">
+      <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>Communication Lab</b> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>Advanced Communication Lab  </b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>PLC & SCADA Center</b></p>
+    </div>
+
+    <div class="faculty-part">
+      <h2>Faculties $ Staff</h2>
+      <div class="tab">
+        <table border="1px">
+           <tr>
+            <th>Sr.no&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+
+            <th>Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+            <th>Destination&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+            <th>Qualification &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+            <th>Experience&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+            <th>Profile Link&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+           </tr>
+
+           <tr>
+            <td>1</td>
+            <td>ANURADHA A. SANGLE</td>
+            <td>Lecturer</td>
+            <td>M.E.</td>
+            <td>15 Years</td>
+            <td><a href="2.A.A.SANGLE.pdf">View profile</a></td>
+           </tr>
+           <tr>
+            <td>2</td>
+            <td>PRIYA NARAYANDAS MALU</td>
+            <td>Lecturer</td>
+            <td>	B.E</td>
+            <td>11 Years</td>
+            <td><a href="3.P_N_Malu.pdf">View Profile</a></td>
+           </tr>
+           
+           <tr>
+            <td>3</td>
+            <td>PRIYA NARAYANDAS MALU</td>
+            <td>Lecturer</td>
+            <td>B.E</td>
+            <td>11 Years</td>
+            <td><a href="4_J_J_Pathan.pdf">View Profile</a></td>
+           </tr>
+           
+           <tr>
+            <td>4</td>
+            <td>	MAYURI VIJAYACHANDRA SARAF</td>
+            <td>Lecturer</td>
+            <td>M.Tech</td>
+            <td>11 Years</td>
+            <td><a href="5.M.V.Saraf.pdf">View Profile</a></td>
+           </tr>
+            
+           <tr>
+            <td>5</td>
+            <td>PRERNA BHIMRAO DIGHULE</td>
+            <td>Lecturer</td>
+            <td>M.E.</td>
+            <td>11 Years</td>
+            <td><a href="6.P B Dighule.pdf">View Profile</a></td>
+           </tr>
+
+           <tr>
+            <td>6</td>
+            <td>AMRAPALI RAJABHAU BANSODE</td>
+            <td>Lecturer</td>
+            <td>b.E.</td>
+            <td>11 Years</td>
+            <td><a href="7.A.R.Bansode.pdf">View Profile</a></td>
+           </tr>
+
+           <tr>
+            <td>7</td>
+            <td>SEEMA SHARAD DEVKULE</td>
+            <td>Lecturer</td>
+            <td>M.E.</td>
+            <td>13 Years</td>
+            <td><a href="8.S.S. Devkule.pdf">View Profile</a></td>
+           </tr>
+
+           <tr>
+            <td>8</td>
+            <td>MANJUSHRI BABASAHEB HANDE</td>
+            <td>Lecturer</td>
+            <td>M.Tech.</td>
+            <td>9 Years</td>
+            <td><a href="9.M.B.Hande.pdf">View Profile</a></td>
+           </tr>
+           
+        </table>
+
+        <h2>Supporting Faculty</h2>
+         <table>
+          <div >
+            <table border="1px">
+               <tr>
+                <th>Sr.no&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+    
+                <th>Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+                <th>Destination&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+                <th>Qualification &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+                <th>Experience&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+                <th>Profile Link&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+               </tr>
+    
+               <tr>
+                <td>1</td>
+                <td>MANESH BABAN GAIKWAD</td>
+                <td>Instructor (T.L.A.)</td>
+                <td>Diploma in Comp.Engg.</td>
+                <td>6 Years</td>
+                <td><a href="M._B._Gaikwad.pdf">View profile</a></td>
+               </tr>
+               <tr>
+            
+          </div>
+         </table>
+
+      </div>
+
+    </div>
+
+
+
+
+  
+  </div>
+  <div class="rightcolumn">
+    <div class="card">
+      
+      <h2 style="color: #0030ff;">Vision And Mission</h2>
+      
+      <div style="background: #003a6a; color: white;">
+        <div class="v1">
+          <h2>Vision</h2>
+        <p>To create professionally competent, ethical and social Electronics & Telecommunication Engineers for adapting rapidly changing technology in Industry & Society.</p>
+        </div>
+        <div class="v2">
+          <h2>Mission</h2>
+          <p>
+            <span style="color:#0030ff;">M1</span>. 	Offering excellent education system to acquire professional competencies. <br>
+            <span style="color:#0030ff;">M2</span>.Strengthening of Soft skills, especially of Rural students, through Co-curricular & Extra-curricular activities. <br>
+            <span style="color:#0030ff;">M3</span>.	Imparting quality technical education from basics of Science and Mathematics to current fields in Electronics & Telecommunication Engineering to provide knowledge of Embedded System design & implementation through prerequisite courses to facilitate higher studies.
+          
+          </p>
+        </div>
+      </div>
+      
+      
+    </div>
+    <div class="card">
+      <h3 style="color: #0030ff;">Program Educational Objectives</h3>
+      <div class="fakeimg">
+        <span style="color: blue;">PE01</span>:  	Provide socially responsible, environment friendly solutions to Electronics and Telecommunication engineering related broad-based problems adapting professional ethics. <br>
+        <span style="color: blue;">PE02</span>:Adapt state-of-the-art Electronics and Telecommunication engineering broad-based technologies to work in multi-disciplinary work environments. <br>
+        <span style="color: blue;">PE03</span>:	Solve broad-based problems individually and as a team member communicating effectively in the world of work.
+
+      </div>
+
+     
+    </div>
+
+
+
+    <div class="card">
+      
+      <h3 style="color: #0030ff;">Programs Specific Outcomes</h3>
+      <div class="fakeimg" style="height:200px; background-color: #003a6a">
+        
+        <span style="color: blue;">PSO1</span>: 	Electronics and Telecommunication Systems
+        Maintain various types of Electronics and Telecommunication Systems. <br>
+
+        <span style="color: blue;">PSO2</span>:  EDA Tools Usage
+        Use EDA tools to develop simple Electronics and Telecommunication engineering related circuits.
+         <br>
+       
+
+      </div>
+    </div>
+<br>
+  </div>
+  <div class="card">
+    <br>
+    <h3 style="color: #0030ff;">&nbsp;&nbsp;&nbsp;&nbsp;Program Outcomes</h3>
+    <div class="menu">
+      
+      <span style="color: blue;">PO1</span>:  	Basic and Discipline specific knowledge:
+      Apply knowledge of basic mathematics, science and engineering fundamentals and engineering specialization to solve the engineering problems. <br>
+<span style="color: blue;">PO2</span>: Problem analysis:
+Identify and analyse well-defined engineering problems using codified standard methods.<br>
+<span style="color: blue;">PO3</span>:  	Design/ development of solutions:
+Design solutions for well-defined technical problems and assist with the design of systems components or processes to meet specified needs.
+    </div>
+   
+  </div>
+  </div>
+</div>
+
+
+<hr>
+<div class="body1">
+  <div class="body2">
+    <div class="container">
+      <section class="section1">
+          <h1>Curriculum</h1>
+      </section>
+      <div class="one2">
+        <p>
+          1. EJ1I - <a href="Sem_I _syllabus.pdf">View</a> <br>
+          2. EJ2I - <a href="Sem_II_ syllabus.pdf">View</a> <br>
+          3. EJ3I - <a href="Sem_III _ syllabus.pdf">View</a> <br>
+          4. EJ4I - <a href="Sem_IV_ syallabus.pdf">View</a> <br>
+          5. EJ5I - <a href="Sem_V_syllabus.pdf">View</a> <br>
+          6. EJ6I - <a href="Sem_VI _syllabus.pdf">View</a>
+          1. EJ1I - <a href="Sem_I _syllabus.pdf">View</a> <br>
+          2. EJ2I - <a href="Sem_II_ syllabus.pdf">View</a> <br>
+          3. EJ3I - <a href="Sem_III _ syllabus.pdf">View</a> <br>
+          4. EJ4I - <a href="Sem_IV_ syallabus.pdf">View</a> <br>
+          5. EJ5I - <a href="Sem_V_syllabus.pdf">View</a> <br>
+          6. EJ6I - <a href="Sem_VI _syllabus.pdf">View</a>
+          1. EJ1I - <a href="Sem_I _syllabus.pdf">View</a> <br>
+          2. EJ2I - <a href="Sem_II_ syllabus.pdf">View</a> <br>
+          3. EJ3I - <a href="Sem_III _ syllabus.pdf">View</a> <br>
+          4. EJ4I - <a href="Sem_IV_ syallabus.pdf">View</a> <br>
+          5. EJ5I - <a href="Sem_V_syllabus.pdf">View</a> <br>
+          6. EJ6I - <a href="Sem_VI _syllabus.pdf">View</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="body1">
+  <div class="body2">
+    <div class="container1">
+      <section class="section1">
+          <h1>Academic Calendar</h1>
+      </section>
+      <div class="one2">
+        <p>
+          Academic Calendar For 2021-2022 <br>
+          1. MSBTE - <a href="OddsemesterAcademicscheduleforacademicyear202122_010920211421.pdf">View</a> <br>
+          2. Department - <a href="Dept. Academic Calendar_2021_2022_ODD.pdf">View</a> <br>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="body1">
+  <div class="body2">
+    <div class="container">
+      <section class="section1">
+          <h1>Time-Table</h1>
+      </section>
+      <div class="one2">
+        <p>
+          Time-Table
+1. Academic Time Table - <a href="EJ TT 21-22.pdf">View</a> <br>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+   
+
+<div class="body1">
+  <div class="body2">
+    <div class="container">
+      <section class="section1">
+          <h1>Result Analysis</h1>
+      </section>
+      <div class="one2">
+        <p>
+          Result Analysis <br>
+          1. Summer 2020 - <a href="RESULT ANALYSIS _SUMMER 2020.pdf">View</a> <br>
+          2. CO Winter 2020 - <a href="Result_analysis_CO_winter2020.pdf">View</a> <br>
+          3. Summer 2021 - <a href="RESULT ANALYSIS_SUMMER 2021.pdf">View</a> <br>
+          4. Winter 2021 - <a href="Result Analysis_winter 21.pdf">View</a> <br>
+          5. Summer 2022 - <a href="Result analysis summer 2022.pdf">View</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="body1">
+  <div class="body2">
+    <div class="container">
+      <section class="section1">
+          <h1>ADDMISSION</h1>
+      </section>
+      <div class="one2">
+        <p>
+           <br>
+          <a href="mysignpage2.html">TAP HERE TO TAKE ADDMISSION</a> <br>
+          <a href="Fee Structure 2021-22.pdf">FEE STRUCTURE</a> <br>
+          <a href="eduford_img/sbi.png">fees payment </a>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+<script >
+  var arry_banner=new Array("entc2.png","entc3.png","entc4.png","entc5.png","entc6.png","entc7.png");
+	
+	var teimerid=null;
+	var i=0;
+	function disply()
+	{
+	if(teimerid==null)
+	{
+	teimerid=setInterval("disply_bann()",500);
+	}
+	}
+   function disply_bann()
+   {
+     if(i<arry_banner.length)
+	 {
+	 document.getElementById("imges_mona").src=arry_banner[i];
+	 i=i+1;
+	 }
+	 else
+	 {
+	 clearInterval(teimerid);
+	 }
+   }
+   
+   </script>
+
+</body>
+</html>
+
+

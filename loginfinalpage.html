@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+    <head>
+    <meta charset="utf-8">
+    <title>Animated login page</title>
+     <link rel="stylesheet" href="css2.css">
+    </head>
+    <body>
+        <div class="center">
+           <h1>Login</h1>
+           <form method="post">
+            <div class="txt_field">
+                <input type="text" name="loginuser" id="email" required>
+
+                <span></span>
+                <label for="loginuser">Username</label>
+            </div>
+
+
+            <div class="txt_field">
+                <input type="password" name="loginpsswrd" id="password" required>
+                <span></span>
+                <label for="loginpsswrd">Password
+                </label>
+            </div>
+            
+            <button  onclick="auth()"><a href="style1mona.html">Login</a></button>
+            <div class="signup_link">
+               Not a members? <a href="mysignpage.html">Sign Up</a>
+            </div>
+           </form>
+        </div>
+
+        <script>
+            function auth()
+            {
+             var email=document.getElementById("email").value;
+             var password=document.getElementById("password").value;
+             var pattern=/^\w+([-.]?\w+)*@\w+([-.]?\w+)*.\w+([-.]\w+)*$/gmi;
+             var pattern1=/^(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[!@#$%^&*()\-+.]).{6,20}$/gmi;
+             if((pattern.test(email))&&(pattern1.test(password)))
+             {
+                document.cookie=email+"="+password+";expires=Mon, 21 oct 2024 12:00:00 UTC","SameSite=None";
+                alert("ok");
+                window.location.assign("style1mona.html");
+                
+             }
+             else
+             {
+            alert("plese enter valide email ad passowrd");
+             }
+
+            }
+        </script>
+
+    </body>
+</html>

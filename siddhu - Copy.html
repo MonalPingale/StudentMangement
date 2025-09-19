@@ -1,0 +1,27 @@
+<html>
+    <body>
+<button onclick="scrollbar1('mnbvcdsdtyjnbvcdftyujnbcxdfg')">jashgdfgshj</button>
+<script>
+     var scrollpos=0;
+    var maxscroll=100;
+    var blank="";
+    function scrollbar1(text)
+    {
+window.setInterval(disply(text),500);
+    }
+
+function disply(text)
+{
+    window.status=blank+text;
+    scrollpos++;
+    blank+=" ";
+    if(scrollpos>maxscroll)
+    {
+        scrollpos=0;
+        blank="";
+    }
+}
+</script>
+
+    </body>
+    </html>

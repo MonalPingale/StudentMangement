@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>College Addmission Form</title>
+        <style>
+            #h11{
+                color: black;
+                font-family: Algerian;
+            }
+            #fiel1{
+                color:whitesmoke;
+                background-color: #064463;
+            }
+            #hrfiled
+            {
+                color: black;
+            }
+            #sty
+            {
+                color: black;
+            }
+            .firstimg{
+               
+            width: 200px;
+            height: 200px;
+            
+            margin: auto;
+            }
+            
+        </style>
+    </head>
+    <body bgcolor="whitesmoke" onload="loadevent()" onunload="unloadevent()">
+        <fieldset>
+            <center> <h1 id="h11" onselect="mona()">Government Polytechnic Awsari</h1> </center>
+            <br>
+            <div class="firstimg">
+                <img src="eduford_img/logigpa.png" width="200" height="200" onmouseover="logo()">
+            </div>
+            
+   
+            <hr id="hrfiled">
+            <center><H1 id="fiel1"> ADDMISSION FORM</H1></center>
+            <hr id="fiel1">
+           
+         <fieldset id="fiel1">
+            <legend id="sty">Student details</legend>
+
+           <form name="vjtech">
+               <table>
+                <!--first row-->
+                  <tr>
+                    <td>
+                          <label for="fname">First Name:</label>
+                    </td>
+                    <td>
+                        <input type="text" id="fname" placeholder="enter first name" required>
+                    </td>
+                    <br>
+                    <td>
+                        <label for="lname">Last Name:</label>
+                  </td>
+                  <td>
+                      <input type="text" id="lname" placeholder="enter last name" required>
+                  </td>
+                  </tr>
+                  <!--end first row-->
+                  <tr>
+                    
+                        <td>
+                            <label for="faname">Father Name:</label>
+                      </td>
+                      <td>
+                          <input type="text" id="faname" placeholder="enter your father name" required>
+                      </td>
+                    
+                  </tr>
+                  <!--second row end-->
+                  <tr>
+                    
+                    <td>
+                        <label for="padd">Post Address:</label>
+                  </td>
+                  <td>
+                      <input type="text" id="padd" placeholder="enter your post  address" >
+                  </td>
+                  <!--third row-->
+                  <tr>
+                    
+                    <td>
+                        <label for="peradd">Personal Address:</label>
+                  </td>
+                  <td>
+                      <input type="text" id="peradd" placeholder="enter your personal address" required>
+                  </td>
+                
+              </tr>
+              <!--fourth row-->
+              <tr>
+                    
+                <td>
+                    Gender:
+              </td>
+              <td>
+                  <input type="radio" name="Gender" Value="Male" required>Male
+              </td>
+              <td>
+                <input type="radio" name="Gender" Value="Female" required>Female
+              </td>
+              <td>
+                <input type="radio" name="Gender" Value="others" required>other
+              </td>
+            
+          </tr>
+          <!--fifth row-->
+                <tr>
+                    <td>
+                        <label for="cource">Cource:</label>
+                    </td>
+                    <td>
+                        <select name="course" id="cource" placeholder="course">
+                            <option value="-1">selected</option>
+                            <option value="diploma">CO Department</option>
+                            <option value="MCA">ENTC Department</option>
+                            <option value="MBA">CIVIL Department</option>
+                            <option value="M.TECH">IT Department</option>
+                            
+                        </select>
+                    </td>
+                </tr>
+                <!--sixth row-->
+                <tr>
+                    <td>
+                        <label for="State">State:</label>
+                    </td>
+                    <td>
+                        <select name="state" id="State" placeholder="state">
+                            <option value="-1">selected</option>
+                            <option value="Odisha">Odisha</option>
+                            <option value="asam">AASAM</option>
+                            <option value="Kedarnath">Kedarnath</option>
+                            <option value="Gujrath">Gujrath</option>
+                        </select>
+                    </td>
+                </tr>
+                <!--seventh row-->
+                <tr>
+                    <td>
+                        <label for="Distinct">Distinct:</label>
+                    </td>
+                    <td>
+                        <select name="Distinct" id="Distinct" placeholder="Distinct" onchange="changeevent(this.value)">
+                            <option value="-1">selected</option>
+                            <option value="kedarnath">kedarnath</option>
+                            <option value="bhermpur">bhermpur</option>
+                        </select>
+
+                    </td>
+                </tr>
+                <!--eighth row-->
+                <tr>
+                    <td>
+                        <label for="Email">Email:</label>
+                    </td>
+                    <td>
+                        <input type="email" id="Email" placeholder="ennter email">
+                    </td>
+                </tr>
+                <!---->
+                <tr>
+                    <td>
+                        <label for="birth">DOB:</label>
+                    </td>
+                    <td>
+                        <input type="date" id="birth" required>
+                    </td>
+                </tr>
+                <!---->
+                <TR>
+                    <td>
+                        <label for="Mobile">Mobile:</label>
+                    </td>
+                    <td>
+                        <input type="text" id="Mobile" required>
+                    </td>
+                </TR>
+                <!---->
+                <tr>
+                    <td>
+                        10<sup>th</sup> Certificate
+                    </td>
+                    <td>
+                        <input type="file"  required>
+                    </td>
+                </tr>
+                <!---->
+                <tr>
+                    <td>
+                        Comments:
+
+                    </td>
+                    <td>
+                        <textarea name="comment" id="comment1" cols="30" rows="10" placeholder="type here" onselect="selctevent()"></textarea>
+                    </td>
+                </tr>
+                
+               </table>
+            </fieldset>
+
+           </form>
+           <br><br>
+           <hr >
+           <h3 class="cls">DECLARATION:</h3>
+           <P >I do hereby declare that above which i have fielled are correct and to the best of my khowlege</P>
+           <br>
+           <form action="">
+            <input type="checkbox" required="required" onclick="select1()">I Agree
+            <hr >
+            <center><tr>
+                <td>
+                    <input type="submit" value="submit" onclick="data()">
+                </td>
+                <td>
+                    <input type="reset" value="reset">
+                </td>
+                
+            </tr></center>
+           </form>           
+        </fieldset>
+        <script>
+            function selctevent()
+            {
+                confirm("you are selected some text in the text area?")
+            }
+            function changeevent(value)
+            {
+           alert("you have selcted:"+value)
+            }
+            function loadevent()
+            {
+               confirm("page loaded succesfully...");
+            }
+            function unloadevent()
+            {
+               confirm("page unloaded succesfully...");
+            }
+            function logo()
+            {
+           alert("welcome to the word of logo")
+
+            }
+            function select1()
+            {
+alert("plese select this checkbox ")
+
+            }
+            function mona()
+            {
+alert("Name of College");
+
+            }
+            function data()
+            {
+            var first=document.getElementById("fname").value;
+            var last=document.forms.vjtech.lname.value;
+            var father=document.getElementById("faname").value;
+            var post=document.getElementById("padd").value;
+            var personal=document.getElementById("peradd").value;
+            var birth=document.getElementById("birth").value;
+            var comm=document.getElementById("comment1").value;
+            var em=document.getElementById("Email").value;
+            
+            alert("your data is save succefully!!");
+            document.write("<h1>WELCOME</h1>");
+            document.write("<br>your first name:"+first);
+            document.write("<br>Email:"+em);
+            document.write("<br>your last name:"+last);
+            document.write("<br>your post name:"+post);
+            document.write("<br>your personal name:"+personal);
+            document.write("<br>father name:"+father);
+            document.write("<br>Birth date:"+birth);
+            document.write("<br>Comment:"+comm);
+           
+            }
+        </script>
+    </body>
+</html>

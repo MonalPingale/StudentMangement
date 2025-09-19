@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+.body1{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+.body2{
+    border: 1px solid purple;
+}
+section{
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    scroll-snap-align: start;
+    border: 1px solid;
+    padding: 0;
+}
+.section1{
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    scroll-snap-align: start;
+    border: 1px solid;
+    padding: 0;
+    background: #003a6a;
+}
+.one1{
+    background-color: #003a6a;
+    width: 200vh;
+    margin-bottom: 160px;
+}
+.one1 h1{
+    padding-left: 500px;
+}
+.two{
+    background-color: #003a6a;
+}
+.three{
+    background-color: #003a6a;
+}
+.four{
+    background-color: #003a6a;
+}
+.container h1{
+    color: black;
+    text-shadow: 1px 1px 4px #003a6a;
+    
+}
+.container{
+    scroll-snap-type: y mandatory;
+    overflow-y: scroll;
+    height:37vh;
+}
+.container1{
+    scroll-snap-type: y mandatory;
+    overflow-y: scroll;
+    height:37vh;
+}
+.container1 h1{
+    color: black;
+    text-shadow: 1px 1px 4px #003a6a;
+}
+.one2{
+    padding: 31px;
+    padding-left: 400px;
+}
